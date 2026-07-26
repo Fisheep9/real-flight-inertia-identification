@@ -1,0 +1,27 @@
+<?xml version="1.0"?>
+<package format="2">
+    <name>geom_inertia_estimator</name>
+    <version>0.0.1</version>
+    <description>UKF-based real-flight mass and inertia identification for PX4/MAVROS bags.</description>
+
+    <maintainer email="valentinwueest@gmail.com">Valentin Wueest</maintainer>
+
+    <license>GPL-3.0</license>
+
+    <author>Valentin Wueest</author>
+
+    <buildtool_depend>catkin</buildtool_depend>
+    <build_depend>message_generation</build_depend>
+    <exec_depend>message_runtime</exec_depend>
+
+    <depend>geometry_msgs</depend>
+    <depend>nav_msgs</depend>
+    <depend>sensor_msgs</depend>
+    <depend>roscpp</depend>
+    <depend>mavros_msgs</depend>
+    <depend>std_msgs</depend>
+
+
+    <export>
+    </export>
+</package>

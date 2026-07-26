@@ -1,0 +1,81 @@
+# RL 8-inch quadrotor physical model with ESC input order from PX4 ULog.
+RImu:
+    Omega: {x: 3.0e-2, y: 3.0e-2, z: 3.0e-2}
+    a: {x: 4.84, y: 4.84, z: 4.84}
+
+physical_limits:
+    max_r_BM_abs: 0.03
+
+estimation:
+    estimate_center_of_mass: false
+    estimate_pose_sensor_offset: false
+    estimate_imu_offset: false
+
+initialization:
+    min_mean_rotor_speed: 450.0
+
+runtime:
+    min_mean_rotor_speed: 400.0
+
+Qx: [7.5e-3, 7.5e-3, 7.5e-3,
+     1.0e-3, 1.0e-3, 1.0e-3,
+     1.0e-2, 1.0e-2, 1.0e-2,
+     7.5e-1, 7.5e-1, 7.5e-1,
+     2.5e-7,
+     5.0e-11, 5.0e-11, 5.0e-11,
+     0.0, 0.0, 0.0,
+     0.0, 0.0, 0.0,
+     0.0, 0.0,
+     1.0e-4, 1.0e-4, 1.0e-4,
+     1.0e-6, 1.0e-6, 1.0e-6]
+
+x0:
+    m: 1.337
+    I: {x: 0.00951776, y: 0.00711707, z: 0.01092935}
+    # Equivalent CoM offset inferred from the Odin flight motor balance.
+    r_BM: {x: 0.006015, y: -0.007071, z: 0.0}
+    r_BP: {x: 0.0, y: 0.0, z: 0.0}
+    r_BI: {x: 0.0, y: 0.0}
+
+P0:
+    v: {x: 1.0, y: 1.0, z: 1.0}
+    m: 1.0e-2
+    I: {x: 3.9e-7, y: 3.9e-7, z: 3.9e-7}
+    r_BM: {x: 1.0e-9, y: 1.0e-9, z: 1.0e-9}
+    r_BP: {x: 1.0e-9, y: 1.0e-9, z: 1.0e-9}
+    r_BI: {x: 1.0e-9, y: 1.0e-9}
+    b_a: {x: 4.0, y: 4.0, z: 4.0}
+    b_Omega: {x: 1.0, y: 1.0, z: 1.0}
+
+UKF:
+    alpha: 1.0
+    beta: 2.0
+    kappa: 0.0
+
+R_BP: [1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0]
+R_BI: [1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0]
+
+# MAVROS ESCStatus order from the reference ULog:
+# ESC[0]=Motor3/front-left, ESC[1]=Motor2/back-left,
+# ESC[2]=Motor1/front-right, ESC[3]=Motor4/back-right.
+multirotor:
+    rotor1:
+        kf: 6.55e-6
+        km: 7.86e-8
+        R: [1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0]
+        t: [0.114, 0.135, 0.0]
+    rotor2:
+        kf: 6.55e-6
+        km: -7.86e-8
+        R: [1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0]
+        t: [-0.114, 0.135, 0.0]
+    rotor3:
+        kf: 6.55e-6
+        km: -7.86e-8
+        R: [1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0]
+        t: [0.114, -0.135, 0.0]
+    rotor4:
+        kf: 6.55e-6
+        km: 7.86e-8
+        R: [1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0]
+        t: [-0.114, -0.135, 0.0]

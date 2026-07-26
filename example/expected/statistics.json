@@ -1,0 +1,90 @@
+{
+  "convergence": {
+    "I_x": {
+      "converged": true,
+      "relative_drift_percent": 1.3117824067939199,
+      "relative_std_percent": 0.4973344162115449,
+      "slope_per_s": -3.0846400171336405e-05
+    },
+    "I_y": {
+      "converged": true,
+      "relative_drift_percent": 0.32560082654080136,
+      "relative_std_percent": 0.5939369356521419,
+      "slope_per_s": 9.328102203527884e-06
+    },
+    "I_z": {
+      "converged": true,
+      "relative_drift_percent": 0.6886225491668542,
+      "relative_std_percent": 0.21014995373202594,
+      "slope_per_s": 1.4652783597812508e-05
+    },
+    "m": {
+      "converged": true,
+      "relative_drift_percent": 0.2224308638377644,
+      "relative_std_percent": 0.1410914196061192,
+      "slope_per_s": 0.0004727716765611602
+    }
+  },
+  "convergence_evaluation_window_s": [
+    42.38263645172119,
+    48.68418741226196
+  ],
+  "duration_s": 52.95552372932434,
+  "final_mean_reference_error_percent": {
+    "I_x": 55.41142492366776,
+    "I_y": 153.21041507514798,
+    "I_z": 22.467137635899714,
+    "m": -0.014305226739217742
+  },
+  "finite_check_passed": true,
+  "identification_window_s": [
+    6.673847675323486,
+    48.68418741226196
+  ],
+  "identification_window_source": "/position_cmd",
+  "inf_count": 0,
+  "last_10_percent": {
+    "I_x": {
+      "mean": 0.014791686436814881,
+      "std": 6.984170790436375e-05
+    },
+    "I_y": {
+      "mean": 0.018021162488188833,
+      "std": 0.00010505383093031739
+    },
+    "I_z": {
+      "mean": 0.013384862107209204,
+      "std": 1.9348205167109757e-05
+    },
+    "m": {
+      "mean": 1.3368087391184966,
+      "std": 0.0013058339608512813
+    },
+    "r_BM_x": {
+      "mean": 0.006014993879944086,
+      "std": 0.0
+    },
+    "r_BM_y": {
+      "mean": -0.007071001920849085,
+      "std": 0.0
+    },
+    "r_BM_z": {
+      "mean": 0.0,
+      "std": 0.0
+    }
+  },
+  "mass_and_inertia_converged": true,
+  "nan_count": 0,
+  "reference": {
+    "I_x": 0.00951776,
+    "I_y": 0.00711707,
+    "I_z": 0.01092935,
+    "m": 1.337,
+    "r_BM_x": 0.006015,
+    "r_BM_y": -0.007071,
+    "r_BM_z": 0.0
+  },
+  "sample_count": 12174,
+  "timestamp_backwards_count": 0,
+  "topic": "/quadrotor/geom_inertia_estimator/param_estimates"
+}

@@ -1,0 +1,26 @@
+<launch>
+    <arg name="use_EKF" default="0"/>
+    <arg name="model" default="quadrotor"/>
+    <arg name="record_all" default="false"/>
+    <arg name="odom_topic" default="/mavros/odometry/in"/>
+    <arg name="imu_topic" default="/mavros/imu/data_raw"/>
+    <arg name="actuator_topic" default="/real/esc_motor_speed"/>
+    <arg name="actuator_msg_type" default="rpm"/>
+    <arg name="config_file" default="$(find geom_inertia_estimator)/config/rl_8_inch_real_params.yaml"/>
+
+    <group ns="$(arg model)">
+        <node pkg="geom_inertia_estimator"
+            type="geom_inertia_estimator"
+            name="geom_inertia_estimator"
+            output="screen">
+            <rosparam file="$(arg config_file)"/>
+            <param name="useEKF" value="$(arg use_EKF)"/>
+            <param name="odom_topic" value="$(arg odom_topic)"/>
+            <param name="imu_topic" value="$(arg imu_topic)"/>
+            <param name="actuator_topic" value="$(arg actuator_topic)"/>
+            <param name="actuator_msg_type" value="$(arg actuator_msg_type)"/>
+        </node>
+        <node if="$(arg record_all)" pkg="rosbag" type="record" name="bag_record" args="-a -O $(find geom_inertia_estimator)/config/result.bag"/>
+
+    </group>
+</launch>

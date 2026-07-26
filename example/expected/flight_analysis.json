@@ -1,0 +1,164 @@
+{
+  "airborne_duration_s": 56.40213656425476,
+  "airborne_window_s": [
+    3.1280484199523926,
+    59.53018498420715
+  ],
+  "gyro_rms_rad_s": [
+    0.9279310041213326,
+    0.7382599327922954,
+    0.4823497921704183
+  ],
+  "input_bag": "/home/pc/code/code/real-flight-inertia-identification/example/odin_20260720_210152.bag",
+  "near_best_inertia_range_kg_m2": {
+    "maximum": [
+      0.013824555803080433,
+      0.01589204239961394,
+      0.007504865744448155
+    ],
+    "minimum": [
+      0.008594152100278656,
+      0.007840332858726836,
+      0.005106065342838309
+    ]
+  },
+  "near_best_solution_count": 18,
+  "rates_hz": {
+    "esc_status": 106.27100435796088,
+    "imu_raw": 105.22193093586543
+  },
+  "reference": {
+    "center_of_mass_m": [
+      0.006015,
+      -0.007071,
+      0.0
+    ],
+    "inertia_kg_m2": [
+      0.00951776,
+      0.00711707,
+      0.01092935
+    ],
+    "mass_kg": 1.337
+  },
+  "rigid_body_reference_error_percent": [
+    18.226780320913534,
+    37.873931041984,
+    -44.459956329669325
+  ],
+  "rigid_body_regression_best": {
+    "condition_number": 2.720473310826616,
+    "inertia_kg_m2": [
+      0.01125254120667178,
+      0.00981258418400973,
+      0.006070165762883285
+    ],
+    "rpm_to_gyro_lag_s": 0.0,
+    "smoothing_window_samples": 9,
+    "torque_rmse_Nm": 0.060701142813453346
+  },
+  "thrust_regression_mass_error_percent": -1.593424664021507,
+  "thrust_regression_mass_kg": 1.3156959122420324,
+  "top_candidate_inertia_range_kg_m2": {
+    "maximum": [
+      0.013241599619096205,
+      0.014047707668261954,
+      0.006631701473198538
+    ],
+    "minimum": [
+      0.009433709547557631,
+      0.008257394160570256,
+      0.0056401353137363
+    ]
+  },
+  "ukf_statistics": {
+    "convergence": {
+      "I_x": {
+        "converged": true,
+        "relative_drift_percent": 1.3117824067939199,
+        "relative_std_percent": 0.4973344162115449,
+        "slope_per_s": -3.0846400171336405e-05
+      },
+      "I_y": {
+        "converged": true,
+        "relative_drift_percent": 0.32560082654080136,
+        "relative_std_percent": 0.5939369356521419,
+        "slope_per_s": 9.328102203527884e-06
+      },
+      "I_z": {
+        "converged": true,
+        "relative_drift_percent": 0.6886225491668542,
+        "relative_std_percent": 0.21014995373202594,
+        "slope_per_s": 1.4652783597812508e-05
+      },
+      "m": {
+        "converged": true,
+        "relative_drift_percent": 0.2224308638377644,
+        "relative_std_percent": 0.1410914196061192,
+        "slope_per_s": 0.0004727716765611602
+      }
+    },
+    "convergence_evaluation_window_s": [
+      42.38263645172119,
+      48.68418741226196
+    ],
+    "duration_s": 52.95552372932434,
+    "final_mean_reference_error_percent": {
+      "I_x": 55.41142492366776,
+      "I_y": 153.21041507514798,
+      "I_z": 22.467137635899714,
+      "m": -0.014305226739217742
+    },
+    "finite_check_passed": true,
+    "identification_window_s": [
+      6.673847675323486,
+      48.68418741226196
+    ],
+    "identification_window_source": "/position_cmd",
+    "inf_count": 0,
+    "last_10_percent": {
+      "I_x": {
+        "mean": 0.014791686436814881,
+        "std": 6.984170790436375e-05
+      },
+      "I_y": {
+        "mean": 0.018021162488188833,
+        "std": 0.00010505383093031739
+      },
+      "I_z": {
+        "mean": 0.013384862107209204,
+        "std": 1.9348205167109757e-05
+      },
+      "m": {
+        "mean": 1.3368087391184966,
+        "std": 0.0013058339608512813
+      },
+      "r_BM_x": {
+        "mean": 0.006014993879944086,
+        "std": 0.0
+      },
+      "r_BM_y": {
+        "mean": -0.007071001920849085,
+        "std": 0.0
+      },
+      "r_BM_z": {
+        "mean": 0.0,
+        "std": 0.0
+      }
+    },
+    "mass_and_inertia_converged": true,
+    "nan_count": 0,
+    "reference": {
+      "I_x": 0.00951776,
+      "I_y": 0.00711707,
+      "I_z": 0.01092935,
+      "m": 1.337,
+      "r_BM_x": 0.006015,
+      "r_BM_y": -0.007071,
+      "r_BM_z": 0.0
+    },
+    "sample_count": 12174,
+    "timestamp_backwards_count": 0,
+    "topic": "/quadrotor/geom_inertia_estimator/param_estimates"
+  },
+  "unreliable_inertia_axes": []
+}

@@ -1,0 +1,14 @@
+catkin_ws/build/
+catkin_ws/devel/
+catkin_ws/install/
+catkin_ws/src/CMakeLists.txt
+results/
+.ros-real-flight/
+*.bag
+*.bag.active
+!example/odin_20260720_210152.bag
+__pycache__/
+*.pyc
+*.pyo
+.idea/
+.vscode/
